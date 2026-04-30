@@ -1,0 +1,28 @@
+
+<!-- Interpolation -->
+<p>Name: {{student.name}}</p>
+<p>Age: {{student.age}}</p>
+<p>Course: {{student.course}}</p>
+<p>Marks: {{student.marks}}</p>
+
+<hr>
+
+<!-- Two-way binding -->
+<label>Update Name:</label>
+<input [(ngModel)]="student.name" />
+
+<br><br>
+
+<!-- Button click event -->
+<button (click)="showAlert()">Submit</button>
+
+<hr>
+
+<!-- ngIf Directive -->
+<div *ngIf="isEligible(); else notEligible">
+  <p style="color: green;">Eligible for Exam</p>
+</div>
+
+<ng-template #notEligible>
+  <p style="color: red;">Not Eligible</p>
+</ng-template>
